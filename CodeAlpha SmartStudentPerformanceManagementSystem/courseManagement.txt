@@ -1,0 +1,5 @@
+sp25-bcs-079,Ali Hassan,Programming Fundamentals,9,13,13,43,101,4,78,B
+sp25-bcs-80,Ali Ahmad,Programming Fundamentals,9,14,20,46,101,4,89,A
+sp25-bcs-079,Ali Hassan,Database,9,13,20,40,102,3,82,A
+sp25-bcs-91,ch Muneeb,Programming Fundamentals,9,10,18,40,101,3,77,B
+sp25-bcs-079,Ali Hassan,Chemistry,9,12,18,47,103,4,86,A

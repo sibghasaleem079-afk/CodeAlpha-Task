@@ -1,0 +1,5 @@
+sp25-bcs-079,Ali Hassan,CS,3,Hassan@gmail.com
+sp25-bcs-80,Ali Ahmad,Cs,3,Ahmad@gmail.com
+sp25-bcs-081,Adil,CS,3,Adil@gmail.com
+sp25-bcs-91,Muneeb,CS,3,muneeb@gmail.com
+sp25-bcs-92,Haider,CS,3,haider@gmail.com
