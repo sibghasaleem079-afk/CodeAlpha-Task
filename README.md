@@ -1,8 +1,8 @@
-# CodeAlpha Tasks 🚀
+CodeAlpha Tasks 
 
 This repository contains my Java Programming tasks completed during my CodeAlpha Internship. These projects demonstrate my understanding of Object-Oriented Programming (OOP), Java Swing GUI development, database integration, and file handling.
 
-## 📌 Projects Included
+ Projects Included
 
 ### 1. Stock Trading Platform 📈
 
@@ -24,9 +24,7 @@ A Java-based stock trading simulation system that provides a simple trading envi
 * MongoDB
 * Object-Oriented Programming (OOP)
 
----
-
-### 2. Hotel Reservation System 🏨
+ 2. Hotel Reservation System 
 
 A hotel management application developed in Java that allows users to manage rooms, reservations, customers, and payments.
 
@@ -49,8 +47,6 @@ A hotel management application developed in Java that allows users to manage roo
 * MongoDB
 * OOP Concepts
 
----
-
 ### 3. Smart Student Performance Management System 🎓
 
 A Java Swing-based application designed to manage student records and analyze academic performance.
@@ -71,10 +67,7 @@ A Java Swing-based application designed to manage student records and analyze ac
 * Java Swing
 * File Handling
 * Object-Oriented Programming
-
----
-
-## 🛠️ Concepts Implemented
+ Concepts Implemented
 
 * Object-Oriented Programming (OOP)
 * GUI Development using Java Swing
@@ -84,9 +77,8 @@ A Java Swing-based application designed to manage student records and analyze ac
 * Exception Handling
 * Data Management
 
-## 📂 Repository Structure
+ Repository Structure
 
-```
 CodeAlpha Task
 │
 ├── Stock Trading Platform
@@ -94,14 +86,10 @@ CodeAlpha Task
 ├── Hotel Reservation System
 │
 └── Smart Student Performance Management System
-```
-
-## 👩‍💻 Author
+ Author
 
 **Sibgha Saleem**
 
 BS Computer Science Student
 
----
-
-Thank you for visiting my repository! ⭐
+Thank you for visiting my repository! 
